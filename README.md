@@ -6,8 +6,6 @@ A true-black theme for [Omarchy](https://omarchy.org/) with oxide-red window bor
 
 ## Install
 
-On a new machine, make sure Git can access this private repository. If you use the GitHub CLI, run `gh auth login` and `gh auth setup-git` once before installing.
-
 ```bash
 omarchy theme install https://github.com/neilofneils404/omarchy-black-signal-theme
 ```
@@ -31,3 +29,7 @@ The three wallpapers are 2560 × 1664. See [Artwork](ARTWORK.md) for the origina
 | `#000000` | `#bcbdbb` | `#f4581a` | `#091d40` | `#b63713` |
 
 Omarchy generates app colors from [colors.toml](colors.toml). The four `shell.*.toml` files style controls, the launcher, menus and the lock screen. Tested on Omarchy 4.6.
+
+## License
+
+[MIT](LICENSE)
