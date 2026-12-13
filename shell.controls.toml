@@ -1,0 +1,29 @@
+[controls]
+normal-color = "foreground"
+normal-fill-alpha = 0.035
+normal-border = "#82868b"
+normal-border-width = 1
+normal-border-alpha = 0.44
+
+hover-cursor-color = "#3885ff"
+hover-cursor-fill-alpha = 0.15
+hover-cursor-border = "#3885ff"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.58
+
+focus-color = "accent"
+focus-fill-alpha = 0.09
+focus-border = "accent"
+focus-border-width = 1
+focus-border-alpha = 0.85
+
+selected-color = "#3885ff"
+selected-fill-alpha = 0.23
+selected-border = "accent"
+selected-border-width = "0 0 2 0"
+selected-border-alpha = 0.85
+
+pressed-color = "accent"
+pressed-fill-alpha = 0.20
+selection-color = "#3885ff"
+selection-fill-alpha = 0.32

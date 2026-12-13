@@ -1,0 +1,37 @@
+# Black Signal
+mode = "dark"
+
+# Vermilion on black, with cobalt for selected rows
+accent = "#f4581a"
+selection = "#091d40"
+muted = "#82868b"
+
+background = "#000000"
+dark_background = "#0a0b0c"
+darker_background = "#050506"
+lighter_background = "#16181b"
+
+foreground = "#bcbdbb"
+dark_foreground = "#92969a"
+light_foreground = "#cfd1ce"
+bright_foreground = "#dfded8"
+
+# Dark oxide edges keep the hottest colors confined to small marks.
+hyprland_active_border = "rgba(b63713ff)"
+hyprland_inactive_border = "rgba(24272aff)"
+
+red = "#f54243"
+yellow = "#dfa400"
+orange = "#ee6b0d"
+green = "#30b466"
+cyan = "#00afc4"
+blue = "#3885ff"
+magenta = "#bb55fb"
+brown = "#bc7948"
+
+bright_red = "#ff5540"
+bright_yellow = "#ffbf07"
+bright_green = "#33d272"
+bright_cyan = "#00d1dc"
+bright_blue = "#5197ff"
+bright_magenta = "#d763ff"
